@@ -1,7 +1,7 @@
 PKStudio or Porting Kit Studio is IDE for work with [.Net Micro Framework interpreter](https://github.com/NETMF/netmf-interpreter) components.
 
 Project was started in 2010 for [.Net Micro Framework 4.2](http://netmf.codeplex.com/releases/view/91594) release.
-Work for suppert .Net Micro Framework 4.4 is in progress...
+Work for support .Net Micro Framework 4.4 is in progress...
 
 Main features that it allows now are:
 * View Solution as Tree;
