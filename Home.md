@@ -1,1 +1,22 @@
-Welcome to the PKStudio wiki!
+PKStudio or Porting Kit Studio is IDE for work with [.Net Micro Framework interpreter](https://github.com/NETMF/netmf-interpreter) components.
+
+Main features that it allows now are:
+	- View Solution as Tree;
+	- Edit source files;
+	- Compile projects from IDE without any console manipulations;
+	- Jump from compile errors to their possitions in source file editor;
+	- View Libraries, Library Categories, Features, Processors, Assemblies as Trees;
+	- View it's properties in Property Grid and in Forms;
+	- Search Libraries, Library Categories and Features by Name;
+	- Verify components references and GUIDs;
+	- View realtionships between components in graphic diagrams;
+	- Convert MFProjects to fully compiling and linking Keil uVision project!
+
+Planning features:
+	- Modify projects;
+	- Add project to solution;
+	- Create new solution or clone solution;
+	- Edit Libraries, Library Categories and Features properties;
+	- and other...
+
+The target is IDE that allows easily create new .Net Micro Fraimwork ports or modify existing port.
