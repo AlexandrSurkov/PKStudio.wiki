@@ -23,7 +23,7 @@ Compilation errors:
 ![](https://habrastorage.org/files/8a6/b26/160/8a6b26160f404acf939bf9c3bf193948.png)
 
 Diagrams:
-![](https://habrastorage.org/files/262/d04/1da/262d041daf874ae99c98d36d3152e9ec.png)
+![](https://habrastorage.org/files/9ee/978/8ee/9ee9788ee70b49aabc6b4fb5ddcc5bf1.png)
 
 Feature edition:
 ![](https://habrastorage.org/files/458/b8b/533/458b8b53327a4aeabc21ae4c93159ecc.png)
